@@ -29,4 +29,4 @@ Open http://localhost:8000.
 
 ## Next
 
-Replace the repeated card blocks with one reusable class and add media queries for phone widths.
+Replace the repeated card blocks with one reusable class, add media queries for phone widths, and give the Pages dropdown a keyboard path.
