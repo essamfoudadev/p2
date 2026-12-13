@@ -27,11 +27,6 @@ Open http://localhost:8000.
 - Every link is `#`. There are no book, cart or checkout pages.
 - No media queries, so the page is laid out for a desktop width only.
 
-## Honest notes
-
-- The hero copy is left over from another template ("Fashion Sale" and "Minimal Menz Style") and does not match the bookstore content.
-- The same card markup and CSS are repeated for each book, which is quick for practice and slow to maintain.
-
 ## Next
 
-Replace the repeated card blocks with one reusable class, add media queries for phone widths, and give the Pages dropdown a keyboard path, because a menu that opens on hover alone cannot be reached from the keyboard.
+Replace the repeated card blocks with one reusable class and add media queries for phone widths.
